@@ -1,0 +1,42 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
+.pyenv/
+
+# Django-related
+*.log
+db.sqlite3
+media/
+staticfiles/
+local_settings.py
+*.pot
+*.pyc
+
+# VSCode / IDEs / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Python dependency files
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Migrations (optional — if you want to generate fresh ones on each machine)
+# **Warning:** only ignore migrations if you're coordinating them carefully across the team
+# app_name/migrations/__pycache__/
+# app_name/migrations/*.py
+
+# Environment variables / secrets
+.env
+.env.*
+
+# JWT or other auth files (if stored)
+*.jwt
